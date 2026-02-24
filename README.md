@@ -43,17 +43,9 @@ Click the link above to access the deployed application instantly in your browse
    ```
 
 4. **Open in browser**
-   - The app will automatically open at `http://localhost:8501`
+   - The app will automatically open in your browser (localhost)
    - If not, manually navigate to that URL in your browser
 
-## 📋 Requirements
-
-| Package | Version |
-|---------|---------|
-| pandas | 1.3.5 |
-| plotly | 5.15.0 |
-| streamlit | 1.23.1 |
-| openpyxl | 3.8.1 |
 
 ## 🎨 Dashboard Layout
 
@@ -170,3 +162,4 @@ For issues or questions, please check the [Streamlit Documentation](https://docs
 ---
 
 **Built with ❤️ using Streamlit & Plotly**
+
