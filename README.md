@@ -138,11 +138,6 @@ The dashboard expects a file named `supermarkt_sales.xlsx` with the following st
 - This is expected when filters don't match any records
 - Adjust filter selections to see data
 
-**Port already in use (port 8501)**
-```bash
-streamlit run stream_app.py --server.port 8502
-```
-
 ## 📝 License
 
 This project is part of a portfolio. Feel free to use and modify for your own projects.
@@ -162,4 +157,5 @@ For issues or questions, please check the [Streamlit Documentation](https://docs
 ---
 
 **Built with ❤️ using Streamlit & Plotly**
+
 
